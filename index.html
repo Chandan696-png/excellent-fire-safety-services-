@@ -1,149 +1,610 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Excellent Fire Safety Services - fire safety equipment, support and maintenance enquiries in Bengaluru, Karnataka.">
-  <title>Excellent Fire Safety Services | Bengaluru</title>
-  <style>
-    :root{--black:#090909;--panel:#141414;--gold:#d6ad55;--gold2:#f0d58d;--red:#b51f2b;--white:#f7f4ed;--muted:#b9b4aa}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,92%);margin:auto}
-    .topbar{background:#050505;border-bottom:1px solid #28231a;color:var(--muted);font-size:13px;padding:9px 0}
-    .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.96);backdrop-filter:blur(10px);border-bottom:1px solid #302719}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}
-    .mark{width:44px;height:44px;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:22px;clip-path:polygon(50% 0,92% 20%,92% 78%,50% 100%,8% 78%,8% 20%)}
-    .brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;font-weight:600}
-    .links{display:flex;gap:19px;align-items:center;font-size:13px;color:#e6e0d4}
-    .links a:hover{color:var(--gold)} .btn{display:inline-block;padding:12px 19px;background:var(--gold);color:#111;font-weight:800;border-radius:3px;border:1px solid var(--gold);cursor:pointer}
-    .btn:hover{background:var(--gold2)} .btn.outline{background:transparent;color:var(--gold)}
-    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 35%,#5a1718 0,#211012 28%,#090909 68%);padding:100px 0 92px;border-bottom:1px solid #38291b}
-    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(214,173,85,.22);border-radius:50%;right:-90px;top:30px;box-shadow:0 0 0 35px rgba(214,173,85,.035),0 0 0 75px rgba(214,173,85,.025)}
-    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
-    h1{font-size:clamp(38px,6vw,68px);line-height:1.05;max-width:760px;margin:18px 0}
-    h1 span,.gold{color:var(--gold)} .hero p{max-width:600px;color:#d0c9bd;font-size:18px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-    section{padding:76px 0} .section-head{max-width:700px;margin-bottom:34px}
-    h2{font-size:clamp(28px,4vw,40px);margin:8px 0 12px;line-height:1.15}
-    .lead{color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #332b20;padding:24px;border-radius:7px}
-    .card .symbol{font-size:27px;color:var(--gold)} .card h3{margin:10px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
-    .darkband{background:#111;border-top:1px solid #302719;border-bottom:1px solid #302719}
-    .catalogue .card{min-height:190px}
-    .tag{display:inline-block;color:var(--gold);border:1px solid #70582d;padding:4px 9px;font-size:11px;letter-spacing:1px;text-transform:uppercase;border-radius:20px}
-    .two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
-    .list{padding-left:19px;color:var(--muted)}.list li{margin:9px 0}
-    form{display:grid;gap:13px}.field{display:grid;gap:6px}label{font-size:13px;color:#e7ddca}
-    input,select,textarea{width:100%;padding:13px;background:#090909;border:1px solid #49402f;color:white;border-radius:3px;font:inherit}
-    textarea{min-height:110px;resize:vertical}.form-note{font-size:12px;color:var(--muted)}
-    .notice{border-left:3px solid var(--gold);padding:12px 16px;background:#17140f;color:#cfc6b6;font-size:13px}
-    footer{background:#050505;border-top:1px solid #302719;padding:35px 0;color:var(--muted);font-size:13px}
-    .footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:20;background:#1fbd62;color:#061b0d;border-radius:30px;padding:13px 18px;font-weight:800;box-shadow:0 8px 30px #0008}
-    @media(max-width:850px){.links{display:none}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.hero{padding:75px 0}}
-    @media(max-width:560px){.grid{grid-template-columns:1fr}.topbar .wrap{font-size:11px}.brand{font-size:13px}.hero p{font-size:16px}section{padding:55px 0}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Excellent Fire Safety Services | Bengaluru</title>
+<meta name="description" content="Excellent Fire Safety Services - Fire extinguisher supply, refilling, AMC, maintenance, inspection and fire safety training in Bengaluru.">
+
+<style>
+:root {
+ --navy:#10243d;
+ --red:#d52b28;
+ --gold:#e8a832;
+ --light:#f4f6f9;
+ --dark:#202832;
+}
+* {box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body {font-family:Arial,sans-serif;color:var(--dark);line-height:1.6}
+header {
+ background:var(--navy);color:white;padding:14px 6%;
+ display:flex;justify-content:space-between;align-items:center;
+ position:sticky;top:0;z-index:50;
+}
+.logo {font-weight:bold;font-size:18px}
+.logo span {color:var(--gold)}
+nav a {
+ color:white;text-decoration:none;margin-left:15px;font-size:13px;
+}
+nav a:hover {color:var(--gold)}
+.hero {
+ min-height:500px;display:flex;align-items:center;padding:65px 9%;
+ color:white;
+ background:linear-gradient(90deg,#081b30ed,#081b3070),
+ url('images/hero.jpg') center/cover;
+}
+.hero-content {max-width:700px}
+.hero h1 {font-size:45px;line-height:1.2;margin:15px 0}
+.hero p {font-size:17px}
+.tag {color:var(--gold);font-weight:bold;letter-spacing:2px}
+.btn {
+ display:inline-block;background:var(--red);color:white;
+ padding:12px 22px;border-radius:5px;text-decoration:none;
+ border:0;cursor:pointer;font-weight:bold;margin:15px 8px 0 0;
+}
+.btn.gold {background:var(--gold);color:var(--navy)}
+section {padding:65px 8%}
+.heading {text-align:center;margin-bottom:35px}
+.heading h2 {font-size:30px;color:var(--navy)}
+.heading p {color:#667085}
+.about {background:var(--light)}
+.about-grid,.leadership,.contact-grid {
+ display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;
+}
+.about-img {width:100%;height:330px;object-fit:cover;border-radius:10px}
+.about h3 {color:var(--navy);font-size:24px;margin-bottom:12px}
+.services,.products,.gallery {
+ display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.service {
+ background:var(--light);padding:24px;border-radius:10px;
+ border-bottom:4px solid var(--red);
+}
+.service .symbol {font-size:32px}
+.service h3 {color:var(--navy);margin:8px 0}
+.experience {
+ background:var(--navy);color:white;text-align:center;
+ padding:45px 10px;
+}
+.experience h2 {font-size:38px;color:var(--gold)}
+.product {
+ background:var(--light);padding:14px;border-radius:10px;
+ text-align:center;cursor:pointer;transition:.25s;
+}
+.product:hover {transform:translateY(-5px);box-shadow:0 8px 22px #0002}
+.product img {
+ width:100%;height:190px;object-fit:contain;
+ background:white;border-radius:7px;
+}
+.product h3 {color:var(--navy);margin:10px 0 3px}
+.product p {font-size:14px;color:#667085}
+.person {
+ text-align:center;background:white;padding:25px;
+ border-radius:10px;border-bottom:4px solid var(--gold);
+}
+.person img {
+ width:130px;height:130px;object-fit:cover;
+ border-radius:50%;background:#ddd;margin-bottom:12px;
+}
+.person h3 {color:var(--navy)}
+.role {color:var(--red);font-weight:bold}
+.gallery img {
+ width:100%;height:210px;object-fit:cover;border-radius:8px;
+}
+.contact {background:var(--light)}
+.contact-box {background:white;padding:25px;border-radius:10px}
+.contact-box h3 {color:var(--navy);margin-bottom:12px}
+.contact a {color:var(--red);text-decoration:none}
+footer {
+ background:#0b1a2b;color:white;text-align:center;padding:30px;
+}
+.whatsapp {
+ position:fixed;bottom:20px;right:15px;z-index:40;
+ background:#20bd61;color:white;text-decoration:none;
+ padding:13px 18px;border-radius:30px;font-weight:bold;
+}
+
+/* PRODUCT POPUP */
+.product-modal {
+ display:none;position:fixed;inset:0;z-index:100;
+ background:rgba(0,0,0,.82);overflow-y:auto;padding:25px 12px;
+}
+.modal-content {
+ max-width:1050px;background:white;margin:20px auto;
+ padding:30px;border-radius:12px;position:relative;
+}
+.modal-content h2 {color:var(--navy);padding-right:45px}
+.modal-content>p {color:#667085;margin-top:8px}
+.close-btn {
+ position:absolute;right:15px;top:15px;
+ border:0;background:var(--red);color:white;
+ padding:9px 13px;border-radius:5px;cursor:pointer;
+}
+.modal-products {
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:18px;margin-top:25px;
+}
+.modal-item {
+ background:var(--light);padding:14px;
+ border-radius:9px;text-align:center;
+}
+.modal-item img {
+ width:100%;height:190px;object-fit:contain;
+ background:white;border-radius:7px;
+}
+.modal-item h3 {font-size:17px;color:var(--navy);margin:10px 0 4px}
+.modal-item p {font-size:14px}
+.modal-item a {
+ display:inline-block;background:#20bd61;color:white;
+ padding:9px 13px;border-radius:5px;
+ text-decoration:none;margin-top:12px;font-size:13px;
+}
+.back-btn {
+ background:var(--navy);color:white;border:0;
+ padding:9px 15px;border-radius:5px;cursor:pointer;
+ margin-top:20px;
+}
+@media(max-width:750px) {
+ header {flex-direction:column;gap:10px}
+ nav {text-align:center}
+ nav a {display:inline-block;margin:4px;font-size:12px}
+ .hero {min-height:420px;padding:45px 7%}
+ .hero h1 {font-size:34px}
+ .about-grid,.leadership,.contact-grid {grid-template-columns:1fr}
+ .services,.products,.gallery {grid-template-columns:repeat(2,1fr)}
+ section {padding:45px 6%}
+ .modal-products {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:430px) {
+ .services,.products,.gallery,.modal-products {grid-template-columns:1fr}
+}
+</style>
 </head>
+
 <body>
-  <div class="topbar"><div class="wrap"><span>Fire safety solutions • Bengaluru, Karnataka</span><span>Call: +91 95383 77834</span></div></div>
-  <header><nav class="wrap">
-    <a class="brand" href="#home"><span class="mark">E</span><span>EXCELLENT FIRE SAFETY<small>SERVICES</small></span></a>
-    <div class="links"><a href="#services">Services</a><a href="#products">Products</a><a href="#company">Company</a><a href="#tenders">Tenders</a><a href="#contact">Contact</a></div>
-    <a class="btn" href="#quote">Request a Quote</a>
-  </nav></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap">
-      <div class="eyebrow">Protection • Preparedness • Peace of mind</div>
-      <h1>Safety is not an option.<br><span>It's a responsibility.</span></h1>
-      <p>Excellent Fire Safety Services supports businesses and organisations with fire safety equipment enquiries, service support and maintenance solutions in Bengaluru.</p>
-      <div class="actions"><a class="btn" href="#quote">Get a quotation</a><a class="btn outline" href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp us</a></div>
-    </div></section>
 
-    <section id="services"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">What we do</div><h2>Fire safety support for your workplace</h2><p class="lead">Contact us to discuss your site requirements and the right service for your organisation.</p></div>
-      <div class="grid">
-        <article class="card"><div class="symbol">◈</div><h3>Fire extinguisher supply</h3><p>Enquire about fire extinguishers and suitable equipment for your premises and risk requirements.</p></article>
-        <article class="card"><div class="symbol">⚙</div><h3>Inspection & maintenance</h3><p>Discuss inspection, servicing and maintenance requirements for your existing fire safety equipment.</p></article>
-        <article class="card"><div class="symbol">↻</div><h3>AMC enquiries</h3><p>Request information about annual maintenance arrangements and service schedules.</p></article>
-        <article class="card"><div class="symbol">⌂</div><h3>Fire safety audits</h3><p>Share your site details to discuss fire safety audit and preparedness requirements.</p></article>
-        <article class="card"><div class="symbol">▣</div><h3>Institutional & commercial</h3><p>Enquiries for offices, apartments, shops, warehouses, institutions and industrial premises.</p></article>
-        <article class="card"><div class="symbol">☷</div><h3>Quotation support</h3><p>Tell us your location, quantity and requirement to request a tailored quotation.</p></article>
-      </div>
-    </div></section>
+<!-- HEADER -->
+<header>
+ <div class="logo">EXCELLENT <span>FIRE SAFETY SERVICES</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#products">Products</a>
+  <a href="#team">Leadership</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
 
-    <section class="darkband catalogue" id="products"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Product catalogue</div><h2>Explore fire extinguisher categories</h2><p class="lead">The right extinguisher depends on the fire class, site risk and applicable standards. Ask us to help identify your requirement.</p></div>
-      <div class="grid">
-        <article class="card"><span class="tag">Common category</span><h3>ABC Dry Powder</h3><p>Multi-purpose extinguisher category commonly considered for a range of ordinary combustible, flammable-liquid and electrical fire risks, subject to product rating.</p></article>
-        <article class="card"><span class="tag">Electrical / liquid risks</span><h3>CO₂</h3><p>Carbon dioxide extinguisher category often used for electrical equipment and certain flammable-liquid fire risks.</p></article>
-        <article class="card"><span class="tag">Site-specific selection</span><h3>Foam / Water</h3><p>Extinguisher categories selected according to the materials present and the applicable fire classification.</p></article>
-      </div>
-      <p class="form-note" style="margin-top:18px">Product availability, capacities, ratings, makes and prices are confirmed at quotation stage. Never select an extinguisher based only on appearance.</p>
-    </div></section>
+<!-- HOME -->
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">SAFETY TODAY, SECURITY TOMORROW</div>
+  <h1>Protecting Lives.<br>Securing Properties.</h1>
+  <p>Professional fire protection solutions for industries, apartments, commercial buildings, offices and institutions.</p>
+  <a class="btn" href="#services">Our Services</a>
+  <a class="btn gold" href="#contact">Contact Us</a>
+ </div>
+</section>
 
-    <section id="company"><div class="wrap two">
-      <div><div class="eyebrow">About the company</div><h2>Excellent Fire Safety Services</h2><p class="lead">A Bengaluru-based fire safety business focused on helping customers understand and address their fire protection equipment and maintenance needs.</p><p class="lead" style="margin-top:16px">We welcome enquiries from commercial establishments, residential communities, institutions and other organisations.</p></div>
-      <div class="card"><h3 class="gold">Company profile</h3><ul class="list"><li><b>Business name:</b> Excellent Fire Safety Services</li><li><b>Location:</b> Kanakapura Main Road, Bengaluru Urban, Karnataka</li><li><b>Enquiries:</b> Fire safety equipment, services and AMC</li><li><b>Phone / WhatsApp:</b> +91 95383 77834</li></ul><div class="notice">Add your verified company registration details, licences, certifications, years of experience and project references here before publishing those claims.</div></div>
-    </div></section>
+<!-- ABOUT -->
+<section class="about" id="about">
+ <div class="heading">
+  <h2>About Excellent Fire Safety Services</h2>
+  <p>Your trusted partner in fire protection and safety.</p>
+ </div>
+ <div class="about-grid">
+  <img class="about-img" src="images/company.jpg" alt="Our company">
+  <div>
+   <h3>Experience. Reliability. Safety.</h3>
+   <p>Excellent Fire Safety Services is committed to providing dependable fire protection solutions for commercial, industrial and residential customers.</p>
+   <br>
+   <p>With more than 20 years of fire extinguisher industry experience from our Founder & Director, we focus on quality products, maintenance, fire safety awareness and customer service.</p>
+   <br>
+   <p>Our mission is to support safer workplaces and buildings through responsible fire protection solutions.</p>
+  </div>
+ </div>
+</section>
 
-    <section class="darkband" id="tenders"><div class="wrap two">
-      <div><div class="eyebrow">Institutional & government enquiries</div><h2>Government tender & procurement enquiries</h2><p class="lead">For procurement teams and organisations seeking fire safety equipment or related services, contact us with the tender reference and scope of work.</p></div>
-      <div class="card"><h3>Share your tender requirement</h3><p class="lead">Please include tender ID, department, submission deadline and required product/service details.</p><div class="actions"><a class="btn" href="https://wa.me/919538377834?text=I%20have%20a%20government%20tender%20enquiry%20for%20Excellent%20Fire%20Safety%20Services." target="_blank" rel="noopener">Discuss a tender</a></div><p class="form-note" style="margin-top:14px">Tender eligibility and participation are subject to the relevant registration, documents and tender conditions.</p></div>
-    </div></section>
+<!-- SERVICES -->
+<section id="services">
+ <div class="heading">
+  <h2>Our Services</h2>
+  <p>Complete fire protection solutions under one roof.</p>
+ </div>
+ <div class="services">
+  <div class="service">
+   <div class="symbol">🧯</div>
+   <h3>Fire Extinguisher Supply</h3>
+   <p>Supply of different types of fire extinguishers for various applications.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">🔧</div>
+   <h3>Refilling & Servicing</h3>
+   <p>Fire extinguisher refilling, servicing and maintenance.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">📋</div>
+   <h3>Annual Maintenance</h3>
+   <p>AMC services and periodic maintenance support.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">🏢</div>
+   <h3>Installation</h3>
+   <p>Fire protection equipment installation and placement support.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">🔍</div>
+   <h3>Fire Safety Inspection</h3>
+   <p>Equipment inspection and identification of maintenance requirements.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">👨‍🚒</div>
+   <h3>Fire Safety Training</h3>
+   <p>Fire extinguisher demonstrations and employee awareness training.</p>
+  </div>
+ </div>
+</section>
 
-    <section id="quote"><div class="wrap two">
-      <div><div class="eyebrow">Let's discuss your requirement</div><h2>Request a quotation</h2><p class="lead">Submit your details and the enquiry will open in WhatsApp for you to review and send.</p><p class="notice" style="margin-top:22px">No payment or order is placed through this form. A quotation is subject to confirmation of specifications, quantity, location and availability.</p></div>
-      <form class="card" id="quoteForm">
-        <div class="field"><label for="qname">Name / organisation *</label><input id="qname" required placeholder="Your name or company"></div>
-        <div class="field"><label for="qphone">Contact number *</label><input id="qphone" required type="tel" placeholder="Your phone number"></div>
-        <div class="field"><label for="qtype">Enquiry type</label><select id="qtype"><option>Fire extinguisher supply</option><option>Inspection / maintenance</option><option>AMC enquiry</option><option>Fire safety audit</option><option>Government / institutional tender</option><option>Other</option></select></div>
-        <div class="field"><label for="qdetails">Requirement details *</label><textarea id="qdetails" required placeholder="Product, quantity, site location and any other details"></textarea></div>
-        <button class="btn" type="submit">Continue on WhatsApp</button><div class="form-note">Your WhatsApp app will open with the enquiry details filled in.</div>
-      </form>
-    </div></section>
+<div class="experience">
+ <h2>20+ Years</h2>
+ <h3>Fire Safety Industry Experience</h3>
+ <p>Experience, commitment and dedication to safety.</p>
+</div>
 
-    <section class="darkband" id="amc"><div class="wrap two">
-      <div><div class="eyebrow">Existing customers</div><h2>AMC renewal enquiry</h2><p class="lead">Need to discuss an upcoming maintenance renewal? Share your organisation and service due date.</p></div>
-      <form class="card" id="amcForm">
-        <div class="field"><label for="aname">Name / organisation *</label><input id="aname" required></div>
-        <div class="field"><label for="adate">AMC expiry / renewal due date</label><input id="adate" type="date"></div>
-        <div class="field"><label for="acontact">Contact number *</label><input id="acontact" required type="tel"></div>
-        <div class="field"><label for="anotes">Equipment / site details</label><textarea id="anotes" placeholder="Number of extinguishers, site address or service details"></textarea></div>
-        <button class="btn" type="submit">Send AMC enquiry</button>
-      </form>
-    </div></section>
+<!-- INTERACTIVE PRODUCT CATALOGUE -->
+<section id="products">
+ <div class="heading">
+  <h2>Our Products</h2>
+  <p>Click on a product category to explore different types and capacities.</p>
+ </div>
 
-    <section id="contact"><div class="wrap two">
-      <div><div class="eyebrow">Get in touch</div><h2>Contact Excellent Fire Safety Services</h2><p class="lead">Tell us what you need. We will use your enquiry details to understand the next steps.</p><p><b class="gold">Phone / WhatsApp</b><br><a href="tel:+919538377834">+91 95383 77834</a></p><p><b class="gold">Business location</b><br>Kanakapura Main Road, Bengaluru Urban, Karnataka, India</p><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kanakapura+Main+Road+Bengaluru+Karnataka">View area on map</a></div>
-      <form class="card" id="contactForm"><h3>Customer contact form</h3>
-        <div class="field"><label for="cname">Your name *</label><input id="cname" required></div>
-        <div class="field"><label for="cphone">Phone number *</label><input id="cphone" required type="tel"></div>
-        <div class="field"><label for="cmessage">Message *</label><textarea id="cmessage" required></textarea></div>
-        <button class="btn" type="submit">Send message on WhatsApp</button>
-      </form>
-    </div></section>
-  </main>
-  <footer><div class="wrap footerrow"><div><b style="color:var(--gold)">EXCELLENT FIRE SAFETY SERVICES</b><br>Kanakapura Main Road, Bengaluru Urban, Karnataka</div><div>© <span id="year"></span> Excellent Fire Safety Services. All rights reserved.</div></div></footer>
-  <a class="whatsapp" href="https://wa.me/919538377834?text=Hello%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp</a>
+ <div class="products">
+
+  <div class="product" onclick="showProduct('abc')">
+   <img src="images/abc.jpg" alt="ABC Powder Extinguisher">
+   <h3>ABC Powder</h3>
+   <p>Multipurpose fire extinguisher</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('co2')">
+   <img src="images/co2.jpg" alt="CO2 Extinguisher">
+   <h3>CO2 Extinguisher</h3>
+   <p>Carbon dioxide fire protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('foam')">
+   <img src="images/foam.jpg" alt="Foam Extinguisher">
+   <h3>Foam Extinguisher</h3>
+   <p>Foam-based fire protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('water')">
+   <img src="images/water.jpg" alt="Water Extinguisher">
+   <h3>Water Extinguisher</h3>
+   <p>Class A fire protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('clean')">
+   <img src="images/clean-agent.jpg" alt="Clean Agent">
+   <h3>Clean Agent</h3>
+   <p>Specialised fire protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('wet')">
+   <img src="images/wet-chemical.jpg" alt="Wet Chemical">
+   <h3>Wet Chemical</h3>
+   <p>Commercial kitchen protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('blanket')">
+   <img src="images/fire-blanket.jpg" alt="Fire Blanket">
+   <h3>Fire Blankets</h3>
+   <p>Fire emergency protection</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('hydrant')">
+   <img src="images/hydrant.jpg" alt="Fire Hydrant Equipment">
+   <h3>Fire Hydrant Equipment</h3>
+   <p>Firefighting system equipment</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+  <div class="product" onclick="showProduct('alarm')">
+   <img src="images/fire-alarm.jpg" alt="Fire Alarm System">
+   <h3>Fire Alarm Systems</h3>
+   <p>Fire detection and alarm equipment</p>
+   <button class="btn">View All Types</button>
+  </div>
+
+ </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="about" id="team">
+ <div class="heading">
+  <h2>Our Leadership</h2>
+  <p>Experience and management working together.</p>
+ </div>
+ <div class="leadership">
+  <div class="person">
+   <img src="images/founder.jpg" alt="Shantha Kumar">
+   <h3>Shantha Kumar</h3>
+   <div class="role">Founder & Director</div>
+   <p>Over 20 years of experience in the fire extinguisher and fire safety industry.</p>
+   <p>Phone: 9591811245</p>
+  </div>
+  <div class="person">
+   <img src="images/manager.jpg" alt="Chandan S">
+   <h3>Chandan S</h3>
+   <div class="role">Manager</div>
+   <p>Managing business operations, customer relationships, coordination and business development.</p>
+   <p>Phone: 9538377834</p>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+ <div class="heading">
+  <h2>Our Gallery</h2>
+  <p>Our products, services and fire safety activities.</p>
+ </div>
+ <div class="gallery">
+  <img src="images/gallery1.jpg" alt="Fire safety training">
+  <img src="images/gallery2.jpg" alt="Fire extinguisher demonstration">
+  <img src="images/gallery3.jpg" alt="Fire safety equipment">
+  <img src="images/gallery4.jpg" alt="Fire extinguisher servicing">
+  <img src="images/gallery5.jpg" alt="Fire safety inspection">
+  <img src="images/gallery6.jpg" alt="Fire safety team">
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+ <div class="heading">
+  <h2>Contact Us</h2>
+  <p>Let's discuss your fire safety requirements.</p>
+ </div>
+ <div class="contact-grid">
+  <div class="contact-box">
+   <h3>Company Information</h3>
+   <p><b>Company:</b> Excellent Fire Safety Services</p>
+   <p><b>Founder & Director:</b> Shantha Kumar</p>
+   <p><b>Manager:</b> Chandan S</p>
+   <p><b>Location:</b> Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
+   <p><b>Email:</b> <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
+  </div>
+  <div class="contact-box">
+   <h3>Contact Our Team</h3>
+   <p>Founder & Director: <a href="tel:+919591811245">9591811245</a></p>
+   <p>Manager: <a href="tel:+919538377834">9538377834</a></p>
+   <a class="btn" href="https://wa.me/919538377834">WhatsApp Enquiry</a>
+   <a class="btn gold" href="mailto:excellentfiresafetyservices1@gmail.com">Email Us</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <h3>EXCELLENT FIRE SAFETY SERVICES</h3>
+ <p>Safety Today, Security Tomorrow</p>
+ <p>Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
+ <p>© 2026 Excellent Fire Safety Services. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919538377834">WhatsApp Us</a>
+
+<!-- PRODUCT DETAILS POPUP -->
+<div class="product-modal" id="productModal">
+ <div class="modal-content">
+  <button class="close-btn" onclick="closeProduct()">✕ Close</button>
+  <h2 id="modalTitle"></h2>
+  <p id="modalDescription"></p>
+  <div class="modal-products" id="modalProducts"></div>
+  <button class="back-btn" onclick="closeProduct()">Back to Products</button>
+ </div>
+</div>
+
 <script>
-  const WA_NUMBER = "919538377834";
-  function sendWhatsApp(message){window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(message),"_blank","noopener");}
-  document.getElementById("year").textContent = new Date().getFullYear();
-  document.getElementById("quoteForm").addEventListener("submit",e=>{
-    e.preventDefault();
-    sendWhatsApp("Quotation enquiry - Excellent Fire Safety Services\nName / Organisation: "+qname.value+"\nContact: "+qphone.value+"\nEnquiry type: "+qtype.value+"\nDetails: "+qdetails.value);
-  });
-  document.getElementById("amcForm").addEventListener("submit",e=>{
-    e.preventDefault();
-    sendWhatsApp("AMC renewal enquiry - Excellent Fire Safety Services\nName / Organisation: "+aname.value+"\nRenewal due date: "+adate.value+"\nContact: "+acontact.value+"\nDetails: "+anotes.value);
-  });
-  document.getElementById("contactForm").addEventListener("submit",e=>{
-    e.preventDefault();
-    sendWhatsApp("Customer enquiry - Excellent Fire Safety Services\nName: "+cname.value+"\nContact: "+cphone.value+"\nMessage: "+cmessage.value);
-  });
+
+/* PRODUCT DATABASE
+   Edit capacities and image names according
+   to your actual products and stock.
+*/
+
+const catalogue = {
+
+ abc:{
+  title:"ABC Powder Fire Extinguishers",
+  description:"Multipurpose dry chemical powder extinguishers for suitable Class A, B and C fire risks and energised electrical equipment, according to product rating.",
+  types:[
+   ["1 KG","images/abc-1kg.jpg"],
+   ["2 KG","images/abc-2kg.jpg"],
+   ["4 KG","images/abc-4kg.jpg"],
+   ["6 KG","images/abc-6kg.jpg"],
+   ["9 KG","images/abc-9kg.jpg"],
+   ["12 KG","images/abc-12kg.jpg"]
+  ]
+ },
+
+ co2:{
+  title:"CO2 Fire Extinguishers",
+  description:"Carbon dioxide extinguishers for suitable flammable liquid and energised electrical fire risks.",
+  types:[
+   ["2 KG","images/co2-2kg.jpg"],
+   ["4.5 KG","images/co2-4-5kg.jpg"],
+   ["6.5 KG","images/co2-6-5kg.jpg"]
+  ]
+ },
+
+ foam:{
+  title:"Foam Fire Extinguishers",
+  description:"Foam extinguishers for suitable Class A and flammable liquid fire risks.",
+  types:[
+   ["6 LITRE","images/foam-6l.jpg"],
+   ["9 LITRE","images/foam-9l.jpg"]
+  ]
+ },
+
+ water:{
+  title:"Water Fire Extinguishers",
+  description:"Water extinguishers for suitable Class A fire risks.",
+  types:[
+   ["9 LITRE","images/water-9l.jpg"]
+  ]
+ },
+
+ clean:{
+  title:"Clean Agent Fire Extinguishers",
+  description:"Clean agent extinguishers for suitable specialised applications.",
+  types:[
+   ["2 KG","images/clean-2kg.jpg"],
+   ["4 KG","images/clean-4kg.jpg"],
+   ["6 KG","images/clean-6kg.jpg"]
+  ]
+ },
+
+ wet:{
+  title:"Wet Chemical Fire Extinguishers",
+  description:"Wet chemical extinguishers for suitable cooking oil and fat fire risks.",
+  types:[
+   ["6 LITRE","images/wet-6l.jpg"],
+   ["9 LITRE","images/wet-9l.jpg"]
+  ]
+ },
+
+ blanket:{
+  title:"Fire Blankets",
+  description:"Fire blankets for suitable small fire emergencies and other approved applications.",
+  types:[
+   ["Standard Fire Blanket","images/fire-blanket.jpg"]
+  ]
+ },
+
+ hydrant:{
+  title:"Fire Hydrant Equipment",
+  description:"Fire hydrant and firefighting equipment for suitable building fire protection systems.",
+  types:[
+   ["Hydrant Hose","images/hydrant-hose.jpg"],
+   ["Hose Reel","images/hose-reel.jpg"],
+   ["Hydrant Valve","images/hydrant-valve.jpg"],
+   ["Branch Pipe","images/branch-pipe.jpg"]
+  ]
+ },
+
+ alarm:{
+  title:"Fire Alarm Systems",
+  description:"Fire detection and alarm equipment for building fire safety systems.",
+  types:[
+   ["Smoke Detector","images/smoke-detector.jpg"],
+   ["Heat Detector","images/heat-detector.jpg"],
+   ["Manual Call Point","images/manual-call-point.jpg"],
+   ["Fire Alarm Panel","images/alarm-panel.jpg"],
+   ["Hooter / Sounder","images/fire-hooter.jpg"]
+  ]
+ }
+
+};
+
+/* OPEN PRODUCT DETAILS */
+
+function showProduct(key){
+
+ const product = catalogue[key];
+
+ if(!product) return;
+
+ document.getElementById("modalTitle").innerText=product.title;
+
+ document.getElementById("modalDescription").innerText=
+ product.description;
+
+ const container=document.getElementById("modalProducts");
+
+ container.innerHTML="";
+
+ product.types.forEach(item=>{
+
+  const name=item[0];
+  const photo=item[1];
+
+  const message=
+  "Hello Excellent Fire Safety Services, I am interested in "+
+  product.title+" - "+name+". Please share the details.";
+
+  const card=document.createElement("div");
+  card.className="modal-item";
+
+  const img=document.createElement("img");
+  img.src=photo;
+  img.alt=product.title+" "+name;
+
+  const heading=document.createElement("h3");
+  heading.textContent=product.title;
+
+  const capacity=document.createElement("p");
+  capacity.textContent="Type / Capacity: "+name;
+
+  const enquiry=document.createElement("a");
+  enquiry.href="https://wa.me/919538377834?text="+
+  encodeURIComponent(message);
+  enquiry.target="_blank";
+  enquiry.rel="noopener";
+  enquiry.textContent="Enquire on WhatsApp";
+
+  card.appendChild(img);
+  card.appendChild(heading);
+  card.appendChild(capacity);
+  card.appendChild(enquiry);
+
+  container.appendChild(card);
+
+ });
+
+ document.getElementById("productModal").style.display="block";
+ document.body.style.overflow="hidden";
+}
+
+/* CLOSE PRODUCT DETAILS */
+
+function closeProduct(){
+
+ document.getElementById("productModal").style.display="none";
+ document.body.style.overflow="auto";
+
+}
+
+/* CLOSE WHEN CLICKING OUTSIDE */
+
+document.getElementById("productModal").addEventListener("click",function(event){
+
+ if(event.target===this){
+  closeProduct();
+ }
+
+});
+
+/* CLOSE USING ESCAPE */
+
+document.addEventListener("keydown",function(event){
+
+ if(event.key==="Escape"){
+  closeProduct();
+ }
+
+});
+
 </script>
+
 </body>
 </html>

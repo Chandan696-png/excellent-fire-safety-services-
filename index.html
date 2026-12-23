@@ -4,606 +4,288 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Excellent Fire Safety Services | Bengaluru</title>
-
-<meta name="description" content="Excellent Fire Safety Services Bengaluru provides fire extinguisher supply, refilling, servicing, AMC, fire safety equipment, inspection and training.">
-
+<meta name="description" content="Excellent Fire Safety Services - Fire extinguisher supply, refilling, AMC, maintenance, inspection and fire safety solutions in Bengaluru.">
 <meta name="theme-color" content="#10243d">
 
 <style>
 :root {
-  --navy: #10243d;
-  --blue: #173c60;
-  --gold: #e8a832;
-  --light: #f4f6f9;
-  --text: #263445;
-  --white: #fff;
+ --navy:#10243d;
+ --red:#d52b28;
+ --gold:#e8a832;
+ --light:#f4f6f9;
+ --dark:#202832;
+ --green:#20bd61;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  line-height: 1.6;
-  background: white;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-button {
-  font-family: inherit;
-}
-
-.container {
-  width: 90%;
-  max-width: 1150px;
-  margin: auto;
-}
-
-header {
-  background: var(--navy);
-  color: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-.navbar {
-  min-height: 75px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 17px;
-  font-weight: bold;
-}
-
-.brand img {
-  width: 52px;
-  height: 52px;
-  object-fit: contain;
-  background: white;
-  border-radius: 50%;
-}
-
-.nav-links {
-  display: flex;
-  gap: 22px;
-  align-items: center;
-}
-
-.nav-links a {
-  font-size: 14px;
-  color: white;
-}
-
-.nav-links a:hover {
-  color: var(--gold);
-}
-
-.menu-btn {
-  display: none;
-  background: transparent;
-  color: white;
-  border: 0;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-.hero {
-  min-height: 520px;
-  display: flex;
-  align-items: center;
-  color: white;
-  background:
-    linear-gradient(90deg, rgba(8,25,44,.93), rgba(8,25,44,.58)),
-    url("images/hero.jpg") center/cover no-repeat;
-}
-
-.hero-content {
-  max-width: 700px;
-  padding: 80px 0;
-}
-
-.hero h1 {
-  font-size: clamp(34px, 5vw, 55px);
-  line-height: 1.15;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  font-size: 17px;
-  margin-bottom: 25px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 12px 22px;
-  border-radius: 6px;
-  background: var(--gold);
-  color: #172536;
-  font-weight: bold;
-  border: 0;
-  cursor: pointer;
-  margin: 5px 5px 5px 0;
-}
-
-.btn:hover {
-  opacity: .88;
-}
-
-.btn-outline {
-  background: transparent;
-  color: white;
-  border: 2px solid white;
-}
-
-section {
-  padding: 70px 0;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.section-title h2 {
-  color: var(--navy);
-  font-size: 30px;
-  margin-bottom: 8px;
-}
-
-.section-title p {
-  color: #667085;
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 35px;
-  align-items: center;
-}
-
-.about-grid img {
-  width: 100%;
-  border-radius: 12px;
-  max-height: 380px;
-  object-fit: cover;
-}
-
-.about-grid h2 {
-  color: var(--navy);
-  font-size: 30px;
-  margin-bottom: 15px;
-}
-
-.stats {
-  background: var(--navy);
-  color: white;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  text-align: center;
-  padding: 35px 5%;
-  gap: 20px;
-}
-
-.stats h3 {
-  color: var(--gold);
-  font-size: 30px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 3px 14px #0000000b;
-}
-
-.card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-  background: #f3f4f6;
-}
-
-.card-content {
-  padding: 18px;
-}
-
-.card h3 {
-  color: var(--navy);
-  margin-bottom: 8px;
-}
-
-.card p {
-  font-size: 14px;
-  color: #667085;
-}
-
-.service-card {
-  padding: 25px;
-  background: var(--light);
-  border-radius: 12px;
-  border-bottom: 3px solid var(--gold);
-}
-
-.service-card h3 {
-  color: var(--navy);
-  margin-bottom: 10px;
-}
-
-.service-icon {
-  font-size: 30px;
-  margin-bottom: 12px;
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:var(--dark);line-height:1.6}
+
+header{
+ background:var(--navy);color:#fff;padding:12px 5%;
+ display:flex;justify-content:space-between;align-items:center;
+ gap:20px;position:sticky;top:0;z-index:50;
+ box-shadow:0 3px 14px #0002;
 }
-
-.product-section {
-  background: var(--light);
-}
-
-.product-card {
-  text-align: center;
-}
-
-.product-card button {
-  margin-top: 14px;
-}
-
-.team-card {
-  text-align: center;
-}
-
-.team-card img {
-  height: 260px;
-  object-position: center;
-}
-
-.contact-section {
-  background: var(--navy);
-  color: white;
-}
-
-.contact-section .section-title h2 {
-  color: white;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-}
-
-.contact-box {
-  background: #ffffff12;
-  border: 1px solid #ffffff30;
-  padding: 25px;
-  border-radius: 12px;
-}
-
-.contact-box h3 {
-  color: var(--gold);
-  margin-bottom: 12px;
-}
-
-.contact-box p {
-  margin: 8px 0;
-  overflow-wrap: anywhere;
-}
-
-footer {
-  background: #091829;
-  color: white;
-  text-align: center;
-  padding: 22px;
-  font-size: 13px;
-}
-
-/* PRODUCT MODAL */
-
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: #000b;
-  z-index: 5000;
-  justify-content: center;
-  align-items: center;
-  padding: 15px;
-}
-
-.modal.active {
-  display: flex;
-}
-
-.modal-content {
-  background: white;
-  width: 100%;
-  max-width: 450px;
-  border-radius: 12px;
-  padding: 25px;
-  position: relative;
-}
-
-.modal-content h2 {
-  color: var(--navy);
-  margin-bottom: 12px;
-}
-
-.modal-close {
-  position: absolute;
-  right: 15px;
-  top: 10px;
-  border: 0;
-  background: none;
-  font-size: 27px;
-  cursor: pointer;
-}
-
-/* WHATSAPP BUTTON */
-
-.whatsapp-float {
-  position: fixed;
-  left: 17px;
-  bottom: 18px;
-  z-index: 999;
-  background: #25D366;
-  color: white;
-  padding: 12px 17px;
-  border-radius: 40px;
-  font-weight: bold;
-  box-shadow: 0 4px 15px #0003;
-}
-
-/* RESPONSIVE CHATBOT */
-
-.chatbot-toggle {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  z-index: 10001;
-  background: var(--navy);
-  color: white;
-  border: 2px solid var(--gold);
-  border-radius: 40px;
-  padding: 14px 20px;
-  font-size: 14px;
-  font-weight: bold;
-  cursor: pointer;
-  box-shadow: 0 4px 18px #0004;
-}
-
-.chatbot-box {
-  display: none;
-  position: fixed;
-  right: 18px;
-  bottom: 82px;
-  width: 370px;
-  height: 520px;
-  max-width: calc(100vw - 24px);
-  max-height: calc(100dvh - 110px);
-  background: white;
-  border-radius: 15px;
-  overflow: hidden;
-  z-index: 10000;
-  box-shadow: 0 8px 35px #0004;
-  flex-direction: column;
-}
-
-.chatbot-box.open {
-  display: flex;
-}
-
-.chatbot-header {
-  background: var(--navy);
-  color: white;
-  padding: 15px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-
-.chatbot-header strong {
-  font-size: 14px;
-}
-
-.chatbot-header small {
-  display: block;
-  font-size: 11px;
-  opacity: .8;
-}
-
-.chatbot-close {
-  background: none;
-  border: 0;
-  color: white;
-  font-size: 25px;
-  cursor: pointer;
-}
-
-.chatbot-messages {
-  flex: 1;
-  overflow-y: auto;
-  padding: 14px;
-  background: #f3f5f8;
-}
-
-.chat-message {
-  max-width: 95%;
-  background: white;
-  color: #263445;
-  padding: 11px 13px;
-  border-radius: 12px;
-  margin-bottom: 12px;
-  font-size: 13px;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.chat-message.user {
-  margin-left: auto;
-  background: #dcecff;
+.logo{
+ display:flex;align-items:center;gap:11px;color:#fff;
+ text-decoration:none;font-weight:800;font-size:15px;
+ line-height:1.25;min-width:230px;
 }
-
-.chat-options {
-  display: grid;
-  gap: 7px;
-  margin-bottom: 12px;
+.logo img{
+ width:58px;height:58px;object-fit:contain;
+ background:#fff;border-radius:8px;padding:3px;
 }
+.logo span{display:block;color:var(--gold);font-size:12px;letter-spacing:.7px}
 
-.chat-options button {
-  width: 100%;
-  padding: 11px;
-  text-align: left;
-  border: 1px solid #dce2e9;
-  border-radius: 9px;
-  background: white;
-  color: var(--navy);
-  cursor: pointer;
-  font-size: 13px;
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+nav a{
+ color:#fff;text-decoration:none;padding:7px 8px;
+ font-size:13px;border-radius:4px;
 }
+nav a:hover{color:var(--gold);background:#ffffff12}
 
-.chat-options button:hover {
-  background: #fff3d8;
-  border-color: var(--gold);
+.hero{
+ min-height:510px;display:flex;align-items:center;
+ padding:65px 9%;color:#fff;
+ background:linear-gradient(90deg,#081b30ed,#081b3070),
+ url('images/hero.jpg') center/cover;
 }
+.hero-content{max-width:700px}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.15;margin:15px 0}
+.hero p{font-size:17px;max-width:650px}
+.tag{color:var(--gold);font-weight:bold;letter-spacing:2px}
 
-.chat-input-area {
-  display: flex;
-  gap: 7px;
-  padding: 10px;
-  border-top: 1px solid #eee;
-  background: white;
+.btn{
+ display:inline-block;background:var(--red);color:#fff;
+ padding:11px 19px;border-radius:5px;text-decoration:none;
+ border:0;cursor:pointer;font-weight:bold;margin:15px 8px 0 0;
 }
+.btn.gold{background:var(--gold);color:var(--navy)}
 
-.chat-input-area input {
-  flex: 1;
-  min-width: 0;
-  padding: 11px;
-  border: 1px solid #d5dbe3;
-  border-radius: 8px;
-  outline: none;
-}
+section{padding:65px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:var(--navy)}
+.heading p{color:#667085}
 
-.chat-input-area button {
-  padding: 0 14px;
-  background: var(--navy);
-  color: white;
-  border: 0;
-  border-radius: 8px;
-  cursor: pointer;
-}
+.about{background:var(--light)}
+.about-grid,.leadership,.contact-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:30px;align-items:center;
+}
+.about-img{
+ width:100%;height:330px;object-fit:cover;
+ border-radius:10px;background:#e6eaf0;
+}
+.about h3{color:var(--navy);font-size:24px;margin-bottom:12px}
 
-.chatbot-footer {
-  background: white;
-  color: #667085;
-  text-align: center;
-  padding: 7px;
-  font-size: 10px;
+.services,.products,.{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
 }
-
-@media(max-width:850px) {
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 75px;
-    left: 0;
-    width: 100%;
-    background: var(--navy);
-    padding: 20px;
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .nav-links.show {
-    display: flex;
-  }
-
-  .menu-btn {
-    display: block;
-  }
-
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
+.service{
+ background:var(--light);padding:24px;border-radius:10px;
+ border-bottom:4px solid var(--red);
+}
+.symbol{font-size:32px}
+.service h3{color:var(--navy);margin:8px 0}
+
+.experience{
+ background:var(--navy);color:#fff;text-align:center;padding:45px 10px;
 }
-
-@media(max-width:560px) {
-  .grid,
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero {
-    min-height: 450px;
-  }
-
-  .hero-content {
-    padding: 55px 0;
-  }
-
-  .stats {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 50px 0;
-  }
-
-  .brand {
-    font-size: 13px;
-  }
-
-  .brand img {
-    width: 43px;
-    height: 43px;
-  }
-
-  .chatbot-box {
-    right: 10px;
-    bottom: 75px;
-    width: calc(100vw - 20px);
-    height: min(520px, calc(100dvh - 90px));
-    max-height: calc(100dvh - 90px);
-  }
-
-  .chatbot-toggle {
-    right: 12px;
-    bottom: 12px;
-  }
-
-  .whatsapp-float {
-    left: 12px;
-    bottom: 12px;
-    padding: 12px 14px;
-  }
+.experience h2{font-size:38px;color:var(--gold)}
+
+.product{
+ background:var(--light);padding:14px;border-radius:10px;
+ text-align:center;cursor:pointer;transition:.25s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:0 8px 22px #0002}
+.product img{
+ width:100%;height:190px;object-fit:contain;
+ background:#fff;border-radius:7px;
+}
+.product h3{color:var(--navy);margin:10px 0 3px}
+.product p{font-size:14px;color:#667085}
+
+.person{
+ text-align:center;background:#fff;padding:25px;
+ border-radius:10px;border-bottom:4px solid var(--gold);
+}
+.person img{
+ width:140px;height:140px;object-fit:cover;border-radius:50%;
+ background:#e3e6eb;margin-bottom:12px;
+}
+.person h3{color:var(--navy)}
+.role{color:var(--red);font-weight:bold}
+
+.gallery img{
+ width:100%;height:210px;object-fit:cover;
+ border-radius:8px;background:#e6eaf0;
+}
+
+.contact{background:var(--light)}
+.contact-box{
+ background:#fff;padding:25px;border-radius:10px;
+ overflow-wrap:anywhere;
+}
+.contact-box h3{color:var(--navy);margin-bottom:12px}
+.contact a{color:var(--red);text-decoration:none}
+
+/* FIX: Make WhatsApp button text visible */
+.contact a.btn{color:#fff}
+.contact a.btn.gold{color:var(--navy)}
+
+footer{
+ background:#0b1a2b;color:#fff;text-align:center;padding:30px;
+}
+
+/* PRODUCT POPUP */
+.product-modal{
+ display:none;position:fixed;inset:0;z-index:100;
+ background:#000d;overflow-y:auto;padding:20px 12px;
+}
+.modal-content{
+ max-width:1050px;background:#fff;margin:20px auto;
+ padding:28px;border-radius:12px;position:relative;
+}
+.modal-content h2{color:var(--navy);padding-right:90px}
+.modal-content>p{color:#667085;margin-top:8px}
+.close-btn{
+ position:absolute;right:15px;top:15px;border:0;
+ background:var(--red);color:#fff;padding:9px 13px;
+ border-radius:5px;cursor:pointer;
+}
+.modal-products{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:18px;margin-top:25px;
+}
+.modal-item{
+ background:var(--light);padding:14px;
+ border-radius:9px;text-align:center;
+}
+.modal-item img{
+ width:100%;height:190px;object-fit:contain;
+ background:#fff;border-radius:7px;
+}
+.modal-item h3{font-size:16px;color:var(--navy);margin:10px 0 4px}
+.modal-item p{font-size:14px}
+.modal-item a{
+ display:inline-block;background:var(--green);color:#fff;
+ padding:9px 13px;border-radius:5px;text-decoration:none;
+ margin-top:12px;font-size:13px;
+}
+.back-btn{
+ background:var(--navy);color:#fff;border:0;
+ padding:9px 15px;border-radius:5px;cursor:pointer;margin-top:20px;
+}
+.note{font-size:13px;color:#667085;margin-top:15px}
+
+/* FLOATING WHATSAPP ICON */
+.whatsapp-float{
+ position:fixed;right:20px;bottom:20px;z-index:150;
+ width:58px;height:58px;border-radius:50%;
+ background:#20bd61;color:#fff;
+ display:flex;align-items:center;justify-content:center;
+ text-decoration:none;box-shadow:0 4px 15px #0004;
+ transition:.2s;
+}
+.whatsapp-float:hover{transform:scale(1.08)}
+.whatsapp-float svg{width:34px;height:34px;fill:#fff}
+
+/* CHATBOT BUTTON */
+.chatbot-toggle{
+ position:fixed;right:20px;bottom:92px;z-index:160;
+ border:0;border-radius:30px;background:var(--navy);
+ color:#fff;padding:13px 18px;font-weight:bold;
+ cursor:pointer;box-shadow:0 4px 15px #0004;
+ display:flex;align-items:center;gap:8px;
+}
+.chatbot-toggle span{font-size:20px}
+
+/* CHATBOT WINDOW */
+.chatbot-window{
+ display:none;position:fixed;right:20px;bottom:155px;
+ width:min(360px,calc(100vw - 30px));
+ height:470px;max-height:65vh;
+ background:#fff;border-radius:14px;z-index:170;
+ box-shadow:0 8px 35px #0004;overflow:hidden;
+ border:1px solid #ddd;flex-direction:column;
+}
+.chatbot-window.open{display:flex}
+.chat-header{
+ background:var(--navy);color:#fff;padding:15px;
+ display:flex;justify-content:space-between;align-items:center;
+}
+.chat-header strong{display:block;font-size:16px}
+.chat-header small{color:#dce5ef}
+.chat-close{
+ border:0;background:transparent;color:#fff;
+ font-size:24px;cursor:pointer;
+}
+.chat-messages{
+ flex:1;overflow-y:auto;padding:14px;
+ background:#f4f6f9;
+}
+.chat-message{
+ padding:10px 12px;border-radius:12px;
+ margin-bottom:10px;max-width:90%;
+ font-size:14px;white-space:pre-wrap;
+ overflow-wrap:anywhere;
+}
+.bot-message{
+ background:#fff;color:var(--dark);
+ border:1px solid #e2e6eb;margin-right:auto;
+}
+.user-message{
+ background:#d9f5e2;color:#173b27;margin-left:auto;
+}
+.chat-options{
+ display:flex;flex-wrap:wrap;gap:7px;padding:10px 12px;
+ border-top:1px solid #eee;background:#fff;
+}
+.chat-options button{
+ border:1px solid var(--navy);background:#fff;
+ color:var(--navy);border-radius:18px;
+ padding:7px 10px;font-size:12px;cursor:pointer;
+}
+.chat-options button:hover{background:var(--navy);color:#fff}
+.chat-input-area{
+ display:flex;gap:7px;padding:11px;
+ border-top:1px solid #ddd;background:#fff;
+}
+.chat-input-area input{
+ flex:1;min-width:0;border:1px solid #ccd2d9;
+ border-radius:20px;padding:10px 12px;font-size:14px;
+ outline:none;
+}
+.chat-input-area button{
+ background:var(--green);color:#fff;border:0;
+ border-radius:20px;padding:0 15px;font-weight:bold;
+ cursor:pointer;
+}
+.chat-whatsapp-link{
+ display:inline-block;background:var(--green);
+ color:#fff!important;text-decoration:none;
+ border-radius:6px;padding:7px 10px;margin-top:7px;
+ font-weight:bold;
+}
+
+@media(max-width:850px){
+ header{align-items:flex-start;flex-direction:column;gap:10px}
+ nav{justify-content:flex-start}
+ .about-grid,.leadership,.contact-grid{grid-template-columns:1fr}
+ .services,.products,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ section{padding:48px 6%}
+ .hero{min-height:430px;padding:45px 7%}
+ .modal-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+ .services,.products,.gallery,.modal-products{grid-template-columns:1fr}
+ .logo{min-width:0}
+ .hero h1{font-size:34px}
+ .product img{height:210px}
+ .modal-content{padding:22px 15px}
+ .chatbot-window{right:10px;bottom:145px}
+ .chatbot-toggle{right:15px;bottom:85px}
+ .whatsapp-float{right:15px;bottom:15px}
 }
 </style>
 </head>
@@ -611,383 +293,204 @@ footer {
 <body>
 
 <header>
-  <div class="container navbar">
-
-    <a href="#home" class="brand">
-      <img src="images/logo.jpg" alt="Company Logo">
-      <span>EXCELLENT FIRE SAFETY SERVICES</span>
-    </a>
-
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" onclick="closeMenu()">Home</a>
-      <a href="#about" onclick="closeMenu()">About</a>
-      <a href="#services" onclick="closeMenu()">Services</a>
-      <a href="#products" onclick="closeMenu()">Products</a>
-      <a href="#team" onclick="closeMenu()">Our Team</a>
-      <a href="#contact" onclick="closeMenu()">Contact</a>
-    </nav>
-
-  </div>
+ <a class="logo" href="#home">
+  <img src="images/logo.jpg" alt="Excellent Fire Safety Services logo">
+  <div>EXCELLENT<span>FIRE SAFETY SERVICES</span></div>
+ </a>
+ <nav aria-label="Main navigation">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#products">Products</a>
+  <a href="#team">Leadership</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<!-- HERO -->
-
 <section class="hero" id="home">
-  <div class="container">
-    <div class="hero-content">
-
-      <h1>Your Safety Is Our Responsibility</h1>
-
-      <p>
-        Complete fire safety solutions for businesses, industries,
-        apartments, commercial buildings and institutions.
-      </p>
-
-      <a href="#products" class="btn">Explore Products</a>
-
-      <a href="https://wa.me/919538377834"
-         target="_blank" rel="noopener" class="btn btn-outline">
-        Get a Quotation
-      </a>
-
-    </div>
-  </div>
+ <div class="hero-content">
+  <div class="tag">SAFETY TODAY, SECURITY TOMORROW</div>
+  <h1>Protecting Lives.<br>Securing Properties.</h1>
+  <p>Professional fire protection solutions for industries, apartments, commercial buildings, offices and institutions.</p>
+  <a class="btn" href="#services">Our Services</a>
+  <a class="btn gold" href="#contact">Contact Us</a>
+ </div>
 </section>
 
-<!-- ABOUT -->
-
-<section id="about">
-  <div class="container about-grid">
-
-    <img src="images/company.jpg" alt="Excellent Fire Safety Services">
-
-    <div>
-      <h2>About Our Company</h2>
-
-      <p>
-        Excellent Fire Safety Services is a Bengaluru-based fire safety
-        service provider focused on helping organisations improve
-        workplace and property fire protection.
-      </p>
-
-      <br>
-
-      <p>
-        With over 20 years of industry experience from our leadership,
-        we aim to provide dependable fire extinguisher supply,
-        refilling, maintenance and fire safety solutions.
-      </p>
-
-      <br>
-
-      <p>
-        Our objective is to help customers understand their fire safety
-        requirements and select suitable products and services.
-      </p>
-
-      <br>
-
-      <a href="#contact" class="btn">Contact Our Team</a>
-    </div>
-
+<section class="about" id="about">
+ <div class="heading">
+  <h2>About Excellent Fire Safety Services</h2>
+  <p>Your trusted partner in fire protection and safety.</p>
+ </div>
+ <div class="about-grid">
+  <img class="about-img" src="images/company.jpg" alt="Excellent Fire Safety Services">
+  <div>
+   <h3>Experience. Reliability. Safety.</h3>
+   <p>Excellent Fire Safety Services is committed to providing dependable fire protection solutions for commercial, industrial and residential customers.</p><br>
+   <p>With more than 20 years of fire extinguisher industry experience from our Founder &amp; Director, we focus on quality products, maintenance, fire safety awareness and customer service.</p><br>
+   <p>Our mission is to support safer workplaces and buildings through responsible fire protection solutions.</p>
   </div>
+ </div>
 </section>
-
-<div class="stats">
-  <div>
-    <h3>20+</h3>
-    <p>Years of Industry Experience</p>
-  </div>
-
-  <div>
-    <h3>Multiple</h3>
-    <p>Fire Safety Solutions</p>
-  </div>
-
-  <div>
-    <h3>Bengaluru</h3>
-    <p>Service Location</p>
-  </div>
-</div>
-
-<!-- SERVICES -->
 
 <section id="services">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Our Services</h2>
-      <p>Fire protection and maintenance solutions</p>
-    </div>
-
-    <div class="grid">
-
-      <div class="service-card">
-        <div class="service-icon">🧯</div>
-        <h3>Fire Extinguisher Supply</h3>
-        <p>Supply of different types and capacities of fire extinguishers.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">🔧</div>
-        <h3>Refilling & Servicing</h3>
-        <p>Fire extinguisher refilling, servicing and maintenance.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">📋</div>
-        <h3>Annual Maintenance Contract</h3>
-        <p>Scheduled maintenance and service support for fire safety equipment.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">🚨</div>
-        <h3>Fire Alarm Systems</h3>
-        <p>Fire alarm equipment and related system solutions.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">💧</div>
-        <h3>Fire Hydrant Equipment</h3>
-        <p>Hydrant hoses, hose reels, valves and related equipment.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">👨‍🚒</div>
-        <h3>Fire Safety Training</h3>
-        <p>Fire awareness and extinguisher usage training programmes.</p>
-      </div>
-
-    </div>
-  </div>
+ <div class="heading">
+  <h2>Our Services</h2>
+  <p>Complete fire protection solutions under one roof.</p>
+ </div>
+ <div class="services">
+  <div class="service"><div class="symbol">🧯</div><h3>Fire Extinguisher Supply</h3><p>Supply of different types of fire extinguishers for various applications.</p></div>
+  <div class="service"><div class="symbol">🔧</div><h3>Refilling &amp; Servicing</h3><p>Fire extinguisher refilling, servicing and maintenance.</p></div>
+  <div class="service"><div class="symbol">📋</div><h3>Annual Maintenance</h3><p>AMC services and periodic maintenance support.</p></div>
+  <div class="service"><div class="symbol">🏢</div><h3>Installation</h3><p>Fire protection equipment installation and placement support.</p></div>
+  <div class="service"><div class="symbol">🔍</div><h3>Fire Safety Inspection</h3><p>Equipment inspection and identification of maintenance requirements.</p></div>
+  <div class="service"><div class="symbol">👨‍🚒</div><h3>Fire Safety Training</h3><p>Fire extinguisher demonstrations and employee awareness training.</p></div>
+ </div>
 </section>
 
-<!-- PRODUCTS -->
+<div class="experience">
+ <h2>20+ Years</h2>
+ <h3>Fire Safety Industry Experience</h3>
+ <p>Experience, commitment and dedication to safety.</p>
+</div>
 
-<section class="product-section" id="products">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Our Products</h2>
-      <p>Explore our fire safety products and equipment</p>
-    </div>
-
-    <div class="grid">
-
-      <div class="card product-card">
-        <img src="images/abc.jpg" alt="ABC Powder Fire Extinguisher">
-        <div class="card-content">
-          <h3>ABC Powder Extinguishers</h3>
-          <p>1 kg, 2 kg, 4 kg, 6 kg, 9 kg and 12 kg.</p>
-          <button class="btn" onclick="showProduct('ABC Powder Fire Extinguishers','Available capacities: 1 kg, 2 kg, 4 kg, 6 kg, 9 kg and 12 kg.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/co2.jpg" alt="CO2 Fire Extinguisher">
-        <div class="card-content">
-          <h3>CO₂ Extinguishers</h3>
-          <p>2 kg, 4.5 kg and 6.5 kg.</p>
-          <button class="btn" onclick="showProduct('CO2 Fire Extinguishers','Available capacities: 2 kg, 4.5 kg and 6.5 kg.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/foam.jpg" alt="Foam Fire Extinguisher">
-        <div class="card-content">
-          <h3>Foam Extinguishers</h3>
-          <p>6 litre and 9 litre.</p>
-          <button class="btn" onclick="showProduct('Foam Fire Extinguishers','Available capacities: 6 litre and 9 litre.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/water.jpg" alt="Water Fire Extinguisher">
-        <div class="card-content">
-          <h3>Water Extinguishers</h3>
-          <p>9 litre capacity.</p>
-          <button class="btn" onclick="showProduct('Water Fire Extinguishers','Available capacity: 9 litre.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/clean-agent.jpg" alt="Clean Agent Fire Extinguisher">
-        <div class="card-content">
-          <h3>Clean Agent Extinguishers</h3>
-          <p>2 kg, 4 kg and 6 kg.</p>
-          <button class="btn" onclick="showProduct('Clean Agent Extinguishers','Available capacities: 2 kg, 4 kg and 6 kg.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/wet-chemical.jpg" alt="Wet Chemical Extinguisher">
-        <div class="card-content">
-          <h3>Wet Chemical Extinguishers</h3>
-          <p>6 litre and 9 litre.</p>
-          <button class="btn" onclick="showProduct('Wet Chemical Extinguishers','Available capacities: 6 litre and 9 litre.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/fire-blanket.jpg" alt="Fire Blanket">
-        <div class="card-content">
-          <h3>Fire Blankets</h3>
-          <p>Fire safety blankets for suitable applications.</p>
-          <button class="btn" onclick="showProduct('Fire Blankets','Contact us for sizes and availability.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/hydrant.jpg" alt="Fire Hydrant Equipment">
-        <div class="card-content">
-          <h3>Hydrant Equipment</h3>
-          <p>Hoses, hose reels, valves and branch pipes.</p>
-          <button class="btn" onclick="showProduct('Fire Hydrant Equipment','We deal in hydrant hoses, hose reels, hydrant valves and branch pipes.')">View Details</button>
-        </div>
-      </div>
-
-      <div class="card product-card">
-        <img src="images/fire-alarm.jpg" alt="Fire Alarm System">
-        <div class="card-content">
-          <h3>Fire Alarm Systems</h3>
-          <p>Smoke detectors, heat detectors, panels and alarms.</p>
-          <button class="btn" onclick="showProduct('Fire Alarm Systems','We deal in smoke detectors, heat detectors, manual call points, alarm panels and hooters.')">View Details</button>
-        </div>
-      </div>
-
-    </div>
-  </div>
+<section id="products">
+ <div class="heading">
+  <h2>Our Products</h2>
+  <p>Select a product category to explore types and capacities.</p>
+ </div>
+ <div class="products">
+  <div class="product" onclick="showProduct('abc')"><img src="images/abc.jpg" alt="ABC powder extinguisher"><h3>ABC Powder</h3><p>Multipurpose fire extinguisher</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('co2')"><img src="images/co2.jpg" alt="CO2 extinguisher"><h3>CO₂ Extinguisher</h3><p>Carbon dioxide fire protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('foam')"><img src="images/foam.jpg" alt="Foam extinguisher"><h3>Foam Extinguisher</h3><p>Foam-based fire protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('water')"><img src="images/water.jpg" alt="Water extinguisher"><h3>Water Extinguisher</h3><p>Class A fire protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('clean')"><img src="images/clean-agent.jpg" alt="Clean agent extinguisher"><h3>Clean Agent</h3><p>Specialised fire protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('wet')"><img src="images/wet-chemical.jpg" alt="Wet chemical extinguisher"><h3>Wet Chemical</h3><p>Commercial kitchen protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('blanket')"><img src="images/fire-blanket.jpg" alt="Fire blanket"><h3>Fire Blankets</h3><p>Fire emergency protection</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('hydrant')"><img src="images/hydrant.jpg" alt="Fire hydrant equipment"><h3>Fire Hydrant Equipment</h3><p>Firefighting system equipment</p><button class="btn" type="button">View All Types</button></div>
+  <div class="product" onclick="showProduct('alarm')"><img src="images/fire-alarm.jpg" alt="Fire alarm system"><h3>Fire Alarm Systems</h3><p>Fire detection and alarm equipment</p><button class="btn" type="button">View All Types</button></div>
+ </div>
+ <p class="note">Product availability, specifications and capacities are subject to confirmation. Please contact us for a quotation.</p>
 </section>
 
-<!-- TEAM -->
-
-<section id="team">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Our Leadership</h2>
-      <p>Experience and management behind our services</p>
-    </div>
-
-    <div class="grid">
-
-      <div class="card team-card">
-        <img src="images/founder.jpg" alt="Shantha Kumar">
-        <div class="card-content">
-          <h3>Shantha Kumar</h3>
-          <p>Founder & Director</p>
-          <p>20+ years of fire extinguisher industry experience.</p>
-        </div>
-      </div>
-
-      <div class="card team-card">
-        <img src="images/manager.jpg" alt="Company Manager">
-        <div class="card-content">
-          <h3>Chandan S</h3>
-          <p>Manager</p>
-          <p>Business coordination and customer support.</p>
-        </div>
-      </div>
-
-    </div>
+<section class="about" id="team">
+ <div class="heading">
+  <h2>Our Leadership</h2>
+  <p>Experience and management working together.</p>
+ </div>
+ <div class="leadership">
+  <div class="person">
+   <img src="images/founder.jpg" alt="Shantha Kumar">
+   <h3>Shantha Kumar</h3>
+   <div class="role">Founder &amp; Director</div>
+   <p>Over 20 years of experience in the fire extinguisher and fire safety industry.</p>
+   <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
   </div>
+  <div class="person">
+   <img src="images/manager.jpg" alt="Chandan S">
+   <h3>Chandan S</h3>
+   <div class="role">Manager</div>
+   <p>Managing business operations, customer relationships, coordination and business development.</p>
+   <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
+  </div>
+ </div>
 </section>
 
-<!-- CONTACT -->
 
-<section class="contact-section" id="contact">
-  <div class="container">
-
-    <div class="section-title">
-      <h2>Contact Us</h2>
-      <p>Get in touch for fire safety products and services</p>
-    </div>
-
-    <div class="contact-grid">
-
-      <div class="contact-box">
-        <h3>Excellent Fire Safety Services</h3>
-
-        <p><strong>Location:</strong> 55, Rachanamadu, Kanakapura Main Road, Bengaluru Urban, Karnataka.</p>
-
-        <p><strong>Founder:</strong> Shantha Kumar</p>
-
-        <p><strong>Phone:</strong>
-          <a href="tel:+919591811245">9591811245</a>
-        </p>
-
-        <p><strong>Manager:</strong> Chandan S</p>
-
-        <p><strong>Phone:</strong>
-          <a href="tel:+919538377834">9538377834</a>
-        </p>
-
-        <p><strong>Email:</strong>
-          <a href="mailto:excellentfiresafetyservices1@gmail.com">
-            excellentfiresafetyservices1@gmail.com
-          </a>
-        </p>
-      </div>
-
-      <div class="contact-box">
-        <h3>Request a Quotation</h3>
-
-        <p>
-          Contact our team for extinguisher supply, refilling,
-          AMC, hydrant equipment and fire alarm requirements.
-        </p>
-
-        <br>
-
-        <a class="btn"
-           href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20need%20a%20quotation."
-           target="_blank" rel="noopener">
-          Enquire on WhatsApp
-        </a>
-
-        <a class="btn"
-           href="mailto:excellentfiresafetyservices1@gmail.com">
-          Send Email
-        </a>
-      </div>
-
-    </div>
+<section class="contact" id="contact">
+ <div class="heading">
+  <h2>Contact Us</h2>
+  <p>Let's discuss your fire safety requirements.</p>
+ </div>
+ <div class="contact-grid">
+  <div class="contact-box">
+   <h3>Company Information</h3>
+   <p><b>Company:</b> Excellent Fire Safety Services</p>
+   <p><b>Founder &amp; Director:</b> Shantha Kumar</p>
+   <p><b>Manager:</b> Chandan S</p>
+   <p><b>Location:</b> 55, Rachanamadu, Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
+   <p><b>Email:</b> <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
   </div>
+  <div class="contact-box">
+   <h3>Contact Our Team</h3>
+   <p>Founder &amp; Director: <a href="tel:+919591811245">9591811245</a></p>
+   <p>Manager: <a href="tel:+919538377834">9538377834</a></p>
+   <a class="btn" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+   <a class="btn gold" href="mailto:excellentfiresafetyservices1@gmail.com">Email Us</a>
+  </div>
+ </div>
 </section>
 
 <footer>
-  <p>© <span id="year"></span> Excellent Fire Safety Services. All Rights Reserved.</p>
-  <p>Bengaluru, Karnataka</p>
+ <h3>EXCELLENT FIRE SAFETY SERVICES</h3>
+ <p>Safety Today, Security Tomorrow</p>
+ <p>55, Rachanamadu, Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
+ <p>© 2026 Excellent Fire Safety Services. All Rights Reserved.</p>
 </footer>
 
-<!-- PRODUCT DETAILS MODAL -->
-
-<div class="modal" id="productModal" onclick="closeModalOutside(event)">
-  <div class="modal-content">
-
-    <button class="modal-close" onclick="closeProduct()" aria-label="Close">×</button>
-
-    <h2 id="modalTitle"></h2>
-
-    <p id="modalDescription"></p>
-
-    <br>
-
-    <a id="modalWhatsApp" class="btn" target="_blank" rel="noopener">
-      Enquire on WhatsApp
-    </a>
-
-  </div>
+<!-- PRODUCT DETAILS POPUP -->
+<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-content">
+  <button class="close-btn" onclick="closeProduct()" type="button">✕ Close</button>
+  <h2 id="modalTitle"></h2>
+  <p id="modalDescription"></p>
+  <div class="modal-products" id="modalProducts"></div>
+  <button class="back-btn" onclick="closeProduct()" type="button">Back to Products</button>
+ </div>
 </div>
 
-<!-- CHATBOT -->
-
-<button class="chatbot-toggle" id="chatToggle" onclick="toggleChat()">
-  💬 Chat with us
+<!-- CHATBOT BUTTON -->
+<button class="chatbot-toggle" id="chatbotToggle" type="button" aria-label="Open website chatbot">
+ <span>💬</span> Chat with us
 </button>
 
-<div class="chatbot-box" id="chatbot" aria-label="Customer support chatbot">
+<!-- CHATBOT WINDOW -->
+<div class="chatbot-window" id="chatbotWindow" aria-label="Excellent Fire Safety Services chatbot">
+ <div class="chat-header">
+  <div>
+   <strong>Excellent Fire Safety</strong>
+   <small>Website Assistant</small>
+  </div>
+  <button class="chat-close" id="chatbotClose" type="button" aria-label="Close chatbot">×</button>
+ </div>
 
-  <div class="chatbot-head
+ <div class="chat-messages" id="chatMessages" aria-live="polite">
+  <div class="chat-message bot-message">
+   Hello! Welcome to Excellent Fire Safety Services. 👋
+
+   How can I help you today?
+  </div>
+ </div>
+
+ <div class="chat-options">
+  <button type="button" data-question="products">Our products</button>
+  <button type="button" data-question="refilling">Refilling</button>
+  <button type="button" data-question="amc">AMC services</button>
+  <button type="button" data-question="installation">Installation</button>
+  <button type="button" data-question="training">Training</button>
+  <button type="button" data-question="contact">Contact details</button>
+ </div>
+
+ <form class="chat-input-area" id="chatForm">
+  <input id="chatInput" type="text" placeholder="Type your question..." autocomplete="off" aria-label="Type your question">
+  <button type="submit">Send</button>
+ </form>
+</div>
+
+<!-- FLOATING WHATSAPP ICON -->
+<a class="whatsapp-float"
+ href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services"
+ target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"
+ title="Chat with us on WhatsApp">
+ <svg viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16.04 2.67A13.25 13.25 0 0 0 4.66 22.72L2.8 29.33l6.77-1.78a13.3 13.3 0 0 0 6.46 1.66h.01a13.27 13.27 0 0 0 0-26.54Zm0 24.3h-.01a11.06 11.06 0 0 1-5.64-1.54l-.4-.24-4.02 1.06 1.08-3.92-.26-.41a11.04 11.04 0 1 1 9.25 5.05Zm6.06-8.27c-.33-.16-1.95-.96-2.25-1.07-.3-.11-.52-.16-.74.16-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.16-1.4-.52-2.67-1.65-.99-.88-1.66-1.96-1.85-2.29-.19-.33-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.12-1.14 2.74s1.17 3.18 1.33 3.4c.16.22 2.31 3.53 5.6 4.95.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.95-.8 2.22-1.57.27-.77.27-1.43.19-1.57-.08-.14-.3-.22-.63-.38Z"/>
+ </svg>
+</a>
+
+<script>
+/* PRODUCT CATALOGUE */
+const catalogue = {
+ abc:{
+  title:"ABC Powder Fire Extinguishers",
+  description:"Multipurpose dry chemical powder extinguishers for suitable Class A, B and C fire risks 

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -61,6 +60,7 @@ nav a:hover{color:var(--gold);background:#ffffff12}
  border:0;cursor:pointer;font-weight:bold;margin:15px 8px 0 0;
 }
 .btn.gold{background:var(--gold);color:var(--navy)}
+.btn.whatsapp{background:var(--green);color:#fff}
 
 section{padding:65px 8%}
 .heading{text-align:center;margin-bottom:35px}
@@ -116,6 +116,22 @@ section{padding:65px 8%}
 .person h3{color:var(--navy)}
 .role{color:var(--red);font-weight:bold}
 
+/* PHOTO GALLERY */
+.gallery{background:#fff}
+.gallery-grid{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+}
+.gallery-item{
+ height:240px;background:#e6eaf0;border-radius:10px;overflow:hidden;
+ box-shadow:0 4px 14px #00000012;
+}
+.gallery-item img{
+ width:100%;height:100%;object-fit:cover;display:block;
+ transition:transform .3s ease;
+}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-note{text-align:center;color:#667085;font-size:13px;margin-top:18px}
+
 .contact{background:var(--light)}
 .contact-box{
  background:#fff;padding:25px;border-radius:10px;
@@ -123,10 +139,13 @@ section{padding:65px 8%}
 }
 .contact-box h3{color:var(--navy);margin-bottom:12px}
 .contact a{color:var(--red);text-decoration:none}
-
-/* FIX: Make WhatsApp button text visible */
 .contact a.btn{color:#fff}
 .contact a.btn.gold{color:var(--navy)}
+.contact-person{
+ padding:13px 0;border-bottom:1px solid #e8ebef;
+}
+.contact-person:last-of-type{border-bottom:0}
+.contact-person p{margin:3px 0}
 
 footer{
  background:#0b1a2b;color:#fff;text-align:center;padding:30px;
@@ -190,17 +209,19 @@ footer{
  nav{justify-content:flex-start}
  .about-grid,.leadership,.contact-grid{grid-template-columns:1fr}
  .services,.products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  section{padding:48px 6%}
  .hero{min-height:430px;padding:45px 7%}
  .modal-products{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:480px){
- .services,.products,.modal-products{grid-template-columns:1fr}
+ .services,.products,.modal-products,.gallery-grid{grid-template-columns:1fr}
  .logo{min-width:0}
  .hero h1{font-size:34px}
  .product img{height:210px}
  .modal-content{padding:22px 15px}
  .whatsapp-float{right:15px;bottom:15px}
+ .gallery-item{height:230px}
 }
 </style>
 </head>
@@ -217,6 +238,7 @@ footer{
   <a href="#about">About</a>
   <a href="#services">Services</a>
   <a href="#products">Products</a>
+  <a href="#gallery">Gallery</a>
   <a href="#team">Leadership</a>
   <a href="#contact">Contact</a>
  </nav>
@@ -288,6 +310,23 @@ footer{
  <p class="note">Product availability, specifications and capacities are subject to confirmation. Please contact us for a quotation.</p>
 </section>
 
+<!-- PHOTO GALLERY: replace the sample image paths with your own uploaded image paths -->
+<section class="gallery" id="gallery">
+ <div class="heading">
+  <h2>Photo Gallery</h2>
+  <p>A glimpse of our work, products and activities.</p>
+ </div>
+ <div class="gallery-grid">
+  <div class="gallery-item"><img src="images/gallery-1.jpg" alt="Company gallery photo 1" loading="lazy"></div>
+  <div class="gallery-item"><img src="images/gallery-2.jpg" alt="Company gallery photo 2" loading="lazy"></div>
+  <div class="gallery-item"><img src="images/gallery-3.jpg" alt="Company gallery photo 3" loading="lazy"></div>
+  <div class="gallery-item"><img src="images/gallery-4.jpg" alt="Company gallery photo 4" loading="lazy"></div>
+  <div class="gallery-item"><img src="images/gallery-5.jpg" alt="Company gallery photo 5" loading="lazy"></div>
+  <div class="gallery-item"><img src="images/gallery-6.jpg" alt="Company gallery photo 6" loading="lazy"></div>
+ </div>
+ <p class="gallery-note">You can add more gallery images by copying a gallery image item and changing its image path.</p>
+</section>
+
 <section class="about" id="team">
  <div class="heading">
   <h2>Our Leadership</h2>
@@ -300,6 +339,8 @@ footer{
    <div class="role">Founder &amp; Director</div>
    <p>Over 20 years of experience in the fire extinguisher and fire safety industry.</p>
    <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
+   <p><a href="mailto:excellentsafetyservices@gmail.com">excellentsafetyservices@gmail.com</a></p>
+   <a class="btn whatsapp" href="https://wa.me/919591811245" target="_blank" rel="noopener">WhatsApp</a>
   </div>
   <div class="person">
    <img src="images/manager.jpg" alt="Chandan S">
@@ -307,6 +348,8 @@ footer{
    <div class="role">Manager</div>
    <p>Managing business operations, customer relationships, coordination and business development.</p>
    <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
+   <p><a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
+   <a class="btn whatsapp" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp</a>
   </div>
  </div>
 </section>
@@ -323,14 +366,22 @@ footer{
    <p><b>Founder &amp; Director:</b> Shantha Kumar</p>
    <p><b>Manager:</b> Chandan S</p>
    <p><b>Location:</b> 55, Rachanamadu, Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
-   <p><b>Email:</b> <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
+   <p><b>Company Email:</b> <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
   </div>
   <div class="contact-box">
    <h3>Contact Our Team</h3>
-   <p>Founder &amp; Director: <a href="tel:+919591811245">9591811245</a></p>
-   <p>Manager: <a href="tel:+919538377834">9538377834</a></p>
-   <a class="btn" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp Enquiry</a>
-   <a class="btn gold" href="mailto:excellentfiresafetyservices1@gmail.com">Email Us</a>
+   <div class="contact-person">
+    <p><b>Shantha Kumar – Founder &amp; Director</b></p>
+    <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
+    <p>Email: <a href="mailto:excellentsafetyservices@gmail.com">excellentsafetyservices@gmail.com</a></p>
+    <a class="btn whatsapp" href="https://wa.me/919591811245?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Founder</a>
+   </div>
+   <div class="contact-person">
+    <p><b>Chandan S – Manager</b></p>
+    <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
+    <p>Email: <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
+    <a class="btn whatsapp" href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Manager</a>
+   </div>
   </div>
  </div>
 </section>
@@ -353,7 +404,7 @@ footer{
  </div>
 </div>
 
-<!-- FLOATING WHATSAPP ICON -->
+<!-- FLOATING WHATSAPP ICON: opens the manager's WhatsApp -->
 <a class="whatsapp-float"
  href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services"
  target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"
@@ -402,86 +453,3 @@ const catalogue = {
   categoryImage:"images/wet-chemical.jpg",
   types:[["6 LITRE","images/wet-6l.jpg"],["9 LITRE","images/wet-9l.jpg"]]
  },
- blanket:{
-  title:"Fire Blankets",
-  description:"Fire blankets for suitable small fire emergencies and other approved applications.",
-  categoryImage:"images/fire-blanket.jpg",
-  types:[["Standard Fire Blanket","images/fire-blanket.jpg"]]
- },
- hydrant:{
-  title:"Fire Hydrant Equipment",
-  description:"Fire hydrant and firefighting equipment for suitable building fire protection systems.",
-  categoryImage:"images/hydrant.jpg",
-  types:[["Hydrant Hose","images/hydrant-hose.jpg"],["Hose Reel","images/hose-reel.jpg"],["Hydrant Valve","images/hydrant-valve.jpg"],["Branch Pipe","images/branch-pipe.jpg"]]
- },
- alarm:{
-  title:"Fire Alarm Systems",
-  description:"Fire detection and alarm equipment for building fire safety systems.",
-  categoryImage:"images/fire-alarm.jpg",
-  types:[["Smoke Detector","images/smoke-detector.jpg"],["Heat Detector","images/heat-detector.jpg"],["Manual Call Point","images/manual-call-point.jpg"],["Fire Alarm Panel","images/alarm-panel.jpg"],["Hooter / Sounder","images/fire-hooter.jpg"]]
- }
-};
-
-function showProduct(key){
- const product=catalogue[key];
- if(!product)return;
-
- document.getElementById("modalTitle").textContent=product.title;
- document.getElementById("modalDescription").textContent=product.description;
-
- const container=document.getElementById("modalProducts");
- container.innerHTML="";
-
- product.types.forEach(([name,photo])=>{
-  const message="Hello Excellent Fire Safety Services, I am interested in "+product.title+" - "+name+". Please share the details.";
-
-  const card=document.createElement("div");
-  card.className="modal-item";
-
-  const img=document.createElement("img");
-  img.src=photo;
-  img.alt=product.title+" "+name;
-  img.onerror=function(){
-   if(this.dataset.fallback!=="used"){
-    this.dataset.fallback="used";
-    this.src=product.categoryImage;
-   }else{
-    this.style.display="none";
-   }
-  };
-
-  const heading=document.createElement("h3");
-  heading.textContent=product.title;
-
-  const capacity=document.createElement("p");
-  capacity.textContent="Type / Capacity: "+name;
-
-  const enquiry=document.createElement("a");
-  enquiry.href="https://wa.me/919538377834?text="+encodeURIComponent(message);
-  enquiry.target="_blank";
-  enquiry.rel="noopener";
-  enquiry.textContent="Enquire on WhatsApp";
-
-  card.append(img,heading,capacity,enquiry);
-  container.appendChild(card);
- });
-
- document.getElementById("productModal").style.display="block";
- document.body.style.overflow="hidden";
-}
-
-function closeProduct(){
- document.getElementById("productModal").style.display="none";
- document.body.style.overflow="";
-}
-
-document.getElementById("productModal").addEventListener("click",function(e){
- if(e.target===this)closeProduct();
-});
-
-document.addEventListener("keydown",function(e){
- if(e.key==="Escape")closeProduct();
-});
-</script>
-</body>
-</html>

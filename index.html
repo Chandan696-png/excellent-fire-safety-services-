@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +9,7 @@
 <meta name="theme-color" content="#10243d">
 
 <style>
-:root {
+:root{
  --navy:#10243d;
  --red:#d52b28;
  --gold:#e8a832;
@@ -20,32 +21,32 @@
 body{font-family:Arial,sans-serif;color:var(--dark);line-height:1.6}
 
 header{
- background:var(--navy);color:#fff;padding:12px 5%;
+ background:var(--navy);color:white;padding:12px 5%;
  display:flex;justify-content:space-between;align-items:center;
  gap:20px;position:sticky;top:0;z-index:50;
  box-shadow:0 3px 14px #0002;
 }
 .logo{
- display:flex;align-items:center;gap:11px;color:#fff;
+ display:flex;align-items:center;gap:11px;color:white;
  text-decoration:none;font-weight:800;font-size:15px;
  line-height:1.25;min-width:230px;
 }
 .logo img{
  width:58px;height:58px;object-fit:contain;
- background:#fff;border-radius:8px;padding:3px;
+ background:white;border-radius:8px;padding:3px;
 }
 .logo span{display:block;color:var(--gold);font-size:12px;letter-spacing:.7px}
 
 nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
 nav a{
- color:#fff;text-decoration:none;padding:7px 8px;
+ color:white;text-decoration:none;padding:7px 8px;
  font-size:13px;border-radius:4px;
 }
 nav a:hover{color:var(--gold);background:#ffffff12}
 
 .hero{
  min-height:510px;display:flex;align-items:center;
- padding:65px 9%;color:#fff;
+ padding:65px 9%;color:white;
  background:linear-gradient(90deg,#081b30ed,#081b3070),
  url('images/hero.jpg') center/cover;
 }
@@ -55,12 +56,11 @@ nav a:hover{color:var(--gold);background:#ffffff12}
 .tag{color:var(--gold);font-weight:bold;letter-spacing:2px}
 
 .btn{
- display:inline-block;background:var(--red);color:#fff;
+ display:inline-block;background:var(--red);color:white;
  padding:11px 19px;border-radius:5px;text-decoration:none;
  border:0;cursor:pointer;font-weight:bold;margin:15px 8px 0 0;
 }
 .btn.gold{background:var(--gold);color:var(--navy)}
-.btn.whatsapp{background:var(--green);color:#fff}
 
 section{padding:65px 8%}
 .heading{text-align:center;margin-bottom:35px}
@@ -89,7 +89,7 @@ section{padding:65px 8%}
 .service h3{color:var(--navy);margin:8px 0}
 
 .experience{
- background:var(--navy);color:#fff;text-align:center;padding:45px 10px;
+ background:var(--navy);color:white;text-align:center;padding:45px 10px;
 }
 .experience h2{font-size:38px;color:var(--gold)}
 
@@ -100,13 +100,13 @@ section{padding:65px 8%}
 .product:hover{transform:translateY(-4px);box-shadow:0 8px 22px #0002}
 .product img{
  width:100%;height:190px;object-fit:contain;
- background:#fff;border-radius:7px;
+ background:white;border-radius:7px;
 }
 .product h3{color:var(--navy);margin:10px 0 3px}
 .product p{font-size:14px;color:#667085}
 
 .person{
- text-align:center;background:#fff;padding:25px;
+ text-align:center;background:white;padding:25px;
  border-radius:10px;border-bottom:4px solid var(--gold);
 }
 .person img{
@@ -116,39 +116,57 @@ section{padding:65px 8%}
 .person h3{color:var(--navy)}
 .role{color:var(--red);font-weight:bold}
 
-/* PHOTO GALLERY */
-.gallery{background:#fff}
-.gallery-grid{
- display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
-}
-.gallery-item{
- height:240px;background:#e6eaf0;border-radius:10px;overflow:hidden;
- box-shadow:0 4px 14px #00000012;
-}
-.gallery-item img{
- width:100%;height:100%;object-fit:cover;display:block;
- transition:transform .3s ease;
-}
-.gallery-item:hover img{transform:scale(1.04)}
-.gallery-note{text-align:center;color:#667085;font-size:13px;margin-top:18px}
-
 .contact{background:var(--light)}
 .contact-box{
- background:#fff;padding:25px;border-radius:10px;
+ background:white;padding:25px;border-radius:10px;
  overflow-wrap:anywhere;
 }
 .contact-box h3{color:var(--navy);margin-bottom:12px}
 .contact a{color:var(--red);text-decoration:none}
-.contact a.btn{color:#fff}
+.contact a.btn{color:white}
 .contact a.btn.gold{color:var(--navy)}
-.contact-person{
- padding:13px 0;border-bottom:1px solid #e8ebef;
-}
-.contact-person:last-of-type{border-bottom:0}
-.contact-person p{margin:3px 0}
+
+.email-list a{display:block;margin:5px 0}
 
 footer{
- background:#0b1a2b;color:#fff;text-align:center;padding:30px;
+ background:#0b1a2b;color:white;text-align:center;padding:30px;
+}
+
+/* GALLERY */
+.gallery-section{background:white}
+.gallery-grid{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:18px;
+}
+.gallery-grid img{
+ width:100%;height:240px;
+ object-fit:cover;border-radius:10px;
+ background:var(--light);
+ transition:.3s;
+ cursor:pointer;
+}
+.gallery-grid img:hover{
+ transform:scale(1.025);
+ box-shadow:0 8px 20px #0002;
+}
+
+/* GALLERY IMAGE VIEWER */
+.gallery-viewer{
+ display:none;position:fixed;inset:0;
+ background:#000e;z-index:200;
+ justify-content:center;align-items:center;
+ padding:20px;
+}
+.gallery-viewer img{
+ max-width:95%;max-height:85vh;
+ object-fit:contain;border-radius:8px;
+}
+.gallery-close{
+ position:absolute;top:20px;right:25px;
+ background:var(--red);color:white;border:0;
+ padding:10px 15px;border-radius:5px;
+ cursor:pointer;font-size:16px;
 }
 
 /* PRODUCT POPUP */
@@ -157,14 +175,14 @@ footer{
  background:#000d;overflow-y:auto;padding:20px 12px;
 }
 .modal-content{
- max-width:1050px;background:#fff;margin:20px auto;
+ max-width:1050px;background:white;margin:20px auto;
  padding:28px;border-radius:12px;position:relative;
 }
 .modal-content h2{color:var(--navy);padding-right:90px}
 .modal-content>p{color:#667085;margin-top:8px}
 .close-btn{
  position:absolute;right:15px;top:15px;border:0;
- background:var(--red);color:#fff;padding:9px 13px;
+ background:var(--red);color:white;padding:9px 13px;
  border-radius:5px;cursor:pointer;
 }
 .modal-products{
@@ -177,39 +195,38 @@ footer{
 }
 .modal-item img{
  width:100%;height:190px;object-fit:contain;
- background:#fff;border-radius:7px;
+ background:white;border-radius:7px;
 }
 .modal-item h3{font-size:16px;color:var(--navy);margin:10px 0 4px}
 .modal-item p{font-size:14px}
 .modal-item a{
- display:inline-block;background:var(--green);color:#fff;
+ display:inline-block;background:var(--green);color:white;
  padding:9px 13px;border-radius:5px;text-decoration:none;
  margin-top:12px;font-size:13px;
 }
 .back-btn{
- background:var(--navy);color:#fff;border:0;
+ background:var(--navy);color:white;border:0;
  padding:9px 15px;border-radius:5px;cursor:pointer;margin-top:20px;
 }
 .note{font-size:13px;color:#667085;margin-top:15px}
 
-/* FLOATING WHATSAPP ICON */
+/* WHATSAPP FLOATING BUTTON */
 .whatsapp-float{
  position:fixed;right:20px;bottom:20px;z-index:150;
  width:58px;height:58px;border-radius:50%;
- background:#20bd61;color:#fff;
+ background:#20bd61;color:white;
  display:flex;align-items:center;justify-content:center;
  text-decoration:none;box-shadow:0 4px 15px #0004;
  transition:.2s;
 }
 .whatsapp-float:hover{transform:scale(1.08)}
-.whatsapp-float svg{width:34px;height:34px;fill:#fff}
+.whatsapp-float svg{width:34px;height:34px;fill:white}
 
 @media(max-width:850px){
  header{align-items:flex-start;flex-direction:column;gap:10px}
  nav{justify-content:flex-start}
  .about-grid,.leadership,.contact-grid{grid-template-columns:1fr}
- .services,.products{grid-template-columns:repeat(2,minmax(0,1fr))}
- .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .services,.products,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  section{padding:48px 6%}
  .hero{min-height:430px;padding:45px 7%}
  .modal-products{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -219,9 +236,9 @@ footer{
  .logo{min-width:0}
  .hero h1{font-size:34px}
  .product img{height:210px}
+ .gallery-grid img{height:240px}
  .modal-content{padding:22px 15px}
  .whatsapp-float{right:15px;bottom:15px}
- .gallery-item{height:230px}
 }
 </style>
 </head>
@@ -310,22 +327,28 @@ footer{
  <p class="note">Product availability, specifications and capacities are subject to confirmation. Please contact us for a quotation.</p>
 </section>
 
-<!-- PHOTO GALLERY: replace the sample image paths with your own uploaded image paths -->
-<section class="gallery" id="gallery">
+<!-- GALLERY SECTION -->
+<section class="gallery-section" id="gallery">
  <div class="heading">
-  <h2>Photo Gallery</h2>
-  <p>A glimpse of our work, products and activities.</p>
+  <h2>Our Gallery</h2>
+  <p>A glimpse of our products, activities and fire safety services.</p>
  </div>
+
  <div class="gallery-grid">
-  <div class="gallery-item"><img src="images/gallery-1.jpg" alt="Company gallery photo 1" loading="lazy"></div>
-  <div class="gallery-item"><img src="images/gallery-2.jpg" alt="Company gallery photo 2" loading="lazy"></div>
-  <div class="gallery-item"><img src="images/gallery-3.jpg" alt="Company gallery photo 3" loading="lazy"></div>
-  <div class="gallery-item"><img src="images/gallery-4.jpg" alt="Company gallery photo 4" loading="lazy"></div>
-  <div class="gallery-item"><img src="images/gallery-5.jpg" alt="Company gallery photo 5" loading="lazy"></div>
-  <div class="gallery-item"><img src="images/gallery-6.jpg" alt="Company gallery photo 6" loading="lazy"></div>
+  <img src="images/gallery-1.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
+  <img src="images/gallery-2.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
+  <img src="images/gallery-3.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
+  <img src="images/gallery-4.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
+  <img src="images/gallery-5.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
+  <img src="images/gallery-6.jpg" alt="Company gallery photo" onclick="openGallery(this.src)">
  </div>
- <p class="gallery-note">You can add more gallery images by copying a gallery image item and changing its image path.</p>
 </section>
+
+<!-- GALLERY VIEWER -->
+<div class="gallery-viewer" id="galleryViewer" onclick="closeGallery()">
+ <button class="gallery-close" type="button" onclick="closeGallery()">✕ Close</button>
+ <img id="galleryViewerImage" src="" alt="Gallery enlarged photo">
+</div>
 
 <section class="about" id="team">
  <div class="heading">
@@ -339,17 +362,16 @@ footer{
    <div class="role">Founder &amp; Director</div>
    <p>Over 20 years of experience in the fire extinguisher and fire safety industry.</p>
    <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
-   <p><a href="mailto:excellentsafetyservices@gmail.com">excellentsafetyservices@gmail.com</a></p>
-   <a class="btn whatsapp" href="https://wa.me/919591811245" target="_blank" rel="noopener">WhatsApp</a>
+   <a class="btn" href="https://wa.me/919591811245" target="_blank" rel="noopener">WhatsApp Founder</a>
   </div>
+
   <div class="person">
    <img src="images/manager.jpg" alt="Chandan S">
    <h3>Chandan S</h3>
    <div class="role">Manager</div>
    <p>Managing business operations, customer relationships, coordination and business development.</p>
    <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
-   <p><a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
-   <a class="btn whatsapp" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp</a>
+   <a class="btn" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp Manager</a>
   </div>
  </div>
 </section>
@@ -359,6 +381,7 @@ footer{
   <h2>Contact Us</h2>
   <p>Let's discuss your fire safety requirements.</p>
  </div>
+
  <div class="contact-grid">
   <div class="contact-box">
    <h3>Company Information</h3>
@@ -366,22 +389,30 @@ footer{
    <p><b>Founder &amp; Director:</b> Shantha Kumar</p>
    <p><b>Manager:</b> Chandan S</p>
    <p><b>Location:</b> 55, Rachanamadu, Kanakapura Main Road, Bengaluru Urban, Karnataka</p>
-   <p><b>Company Email:</b> <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
+
+   <br>
+   <h3>Official Company Email IDs</h3>
+   <div class="email-list">
+    <a href="mailto:excellentsafetyservices@gmail.com">excellentsafetyservices@gmail.com</a>
+    <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a>
+   </div>
   </div>
+
   <div class="contact-box">
    <h3>Contact Our Team</h3>
-   <div class="contact-person">
-    <p><b>Shantha Kumar – Founder &amp; Director</b></p>
-    <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
-    <p>Email: <a href="mailto:excellentsafetyservices@gmail.com">excellentsafetyservices@gmail.com</a></p>
-    <a class="btn whatsapp" href="https://wa.me/919591811245?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Founder</a>
-   </div>
-   <div class="contact-person">
-    <p><b>Chandan S – Manager</b></p>
-    <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
-    <p>Email: <a href="mailto:excellentfiresafetyservices1@gmail.com">excellentfiresafetyservices1@gmail.com</a></p>
-    <a class="btn whatsapp" href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Manager</a>
-   </div>
+
+   <p><b>Founder &amp; Director – Shantha Kumar</b></p>
+   <p>Phone: <a href="tel:+919591811245">9591811245</a></p>
+   <a class="btn" href="https://wa.me/919591811245" target="_blank" rel="noopener">WhatsApp Founder</a>
+
+   <br><br>
+
+   <p><b>Manager – Chandan S</b></p>
+   <p>Phone: <a href="tel:+919538377834">9538377834</a></p>
+   <a class="btn" href="https://wa.me/919538377834" target="_blank" rel="noopener">WhatsApp Manager</a>
+
+   <br><br>
+   <a class="btn gold" href="mailto:excellentsafetyservices@gmail.com">Email Company</a>
   </div>
  </div>
 </section>
@@ -404,7 +435,7 @@ footer{
  </div>
 </div>
 
-<!-- FLOATING WHATSAPP ICON: opens the manager's WhatsApp -->
+<!-- FLOATING WHATSAPP ICON -->
 <a class="whatsapp-float"
  href="https://wa.me/919538377834?text=Hello%20Excellent%20Fire%20Safety%20Services"
  target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"
@@ -453,3 +484,102 @@ const catalogue = {
   categoryImage:"images/wet-chemical.jpg",
   types:[["6 LITRE","images/wet-6l.jpg"],["9 LITRE","images/wet-9l.jpg"]]
  },
+ blanket:{
+  title:"Fire Blankets",
+  description:"Fire blankets for suitable small fire emergencies and other approved applications.",
+  categoryImage:"images/fire-blanket.jpg",
+  types:[["Standard Fire Blanket","images/fire-blanket.jpg"]]
+ },
+ hydrant: {
+  title: "Fire Hydrant Equipment",
+  description: "Fire hydrant and firefighting equipment for suitable building fire protection systems.",
+  categoryImage: "images/hydrant.jpg",
+  types: [["Hydrant Hose", "images/hydrant-hose.jpg"], ["Hose Reel", "images/hose-reel.jpg"], ["Hydrant Valve", "images/hydrant-valve.jpg"], ["Branch Pipe", "images/branch-pipe.jpg"]]
+},
+alarm: {
+  title: "Fire Alarm Systems",
+  description: "Fire detection and alarm equipment for building fire safety systems.",
+  categoryImage: "images/fire-alarm.jpg",
+  types: [["Smoke Detector", "images/smoke-detector.jpg"], ["Heat Detector", "images/heat-detector.jpg"], ["Manual Call Point", "images/manual-call-point.jpg"], ["Fire Alarm Panel", "images/alarm-panel.jpg"], ["Hooter / Sounder", "images/fire-hooter.jpg"]]
+}
+};
+
+function showProduct(key) {
+  const product = catalogue[key];
+  if (!product) return;
+
+  document.getElementById("modalTitle").textContent = product.title;
+  document.getElementById("modalDescription").textContent = product.description;
+
+  const container = document.getElementById("modalProducts");
+  container.innerHTML = "";
+
+  product.types.forEach(([name, photo]) => {
+    const message = "Hello Excellent Fire Safety Services, I am interested in " + product.title + " - " + name + ". Please share the details.";
+
+    const card = document.createElement("div");
+    card.className = "modal-item";
+
+    const img = document.createElement("img");
+    img.src = photo;
+    img.alt = product.title + " " + name;
+    img.onerror = function() {
+      if (this.dataset.fallback !== "used") {
+        this.dataset.fallback = "used";
+        this.src = product.categoryImage;
+      } else {
+        this.style.display = "none";
+      }
+    };
+
+    const heading = document.createElement("h3");
+    heading.textContent = product.title;
+
+    const capacity = document.createElement("p");
+    capacity.textContent = "Type / Capacity: " + name;
+
+    const enquiry = document.createElement("a");
+    enquiry.href = "https://wa.me/919538377834?text=" + encodeURIComponent(message);
+    enquiry.target = "_blank";
+    enquiry.rel = "noopener";
+    enquiry.textContent = "Enquire on WhatsApp";
+
+    card.append(img, heading, capacity, enquiry);
+    container.appendChild(card);
+  });
+
+  document.getElementById("productModal").style.display = "block";
+  document.body.style.overflow = "hidden";
+}
+
+function closeProduct() {
+  document.getElementById("productModal").style.display = "none";
+  document.body.style.overflow = "";
+}
+
+/* GALLERY IMAGE VIEWER */
+function openGallery(src) {
+  document.getElementById("galleryViewerImage").src = src;
+  document.getElementById("galleryViewer").style.display = "flex";
+  document.body.style.overflow = "hidden";
+}
+
+function closeGallery() {
+  document.getElementById("galleryViewer").style.display = "none";
+  document.body.style.overflow = "";
+}
+
+document.getElementById("productModal").addEventListener("click", function(e) {
+  if (e.target === this) closeProduct();
+});
+
+document.addEventListener("keydown", function(e) {
+  if (e.key === "Escape") {
+    closeProduct();
+    closeGallery();
+  }
+});
+</script>
+
+</body>
+</html>
